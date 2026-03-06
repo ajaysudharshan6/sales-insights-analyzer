@@ -1,0 +1,6 @@
+Sales Summary Report
+=====================
+
+Electronics: 3652648.00
+Furniture: 2085783.00
+Stationery: 2422101.00
